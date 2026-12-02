@@ -88,6 +88,7 @@ Running real visibility tracking means paying for model calls at volume, so even
 | --- | --- | --- | --- | --- |
 | [elmohq/elmo](https://github.com/elmohq/elmo) | Open-source alternative to Profound and Peec | MIT | 672 | 2026-11-18 |
 | [alexpospekhov/searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) | Open-source AEO, GEO and SEO stack aimed at AI-native founders | none | 97 | 2026-05-04 |
+| [AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade) | Local CLI and MCP server that tracks seven AI engines, keeps every answer in SQLite and writes a ranked plan of pages to fix | MIT | 78 | 2026-12-01 |
 | [jdillard/sphinx-llms-txt](https://github.com/jdillard/sphinx-llms-txt) | llms.txt generator for Sphinx documentation | MIT | 33 | 2026-08-03 |
 | [apify/actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) | Crawls a site and builds an llms.txt from its content | Apache-2.0 | 32 | 2026-05-25 |
 | [4hse/astro-llms-txt](https://github.com/4hse/astro-llms-txt) | llms.txt generation for Astro sites | MIT | 22 | 2026-04-21 |
