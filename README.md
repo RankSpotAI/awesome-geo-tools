@@ -94,6 +94,7 @@ Running real visibility tracking means paying for model calls at volume, so even
 | [aircodelabs/llms-txt-generator](https://github.com/aircodelabs/llms-txt-generator) | Generates llms.txt and llms-full.txt | MIT | 19 | 2025-06-18 |
 | [nermalcat69/astro-llms-generate](https://github.com/nermalcat69/astro-llms-generate) | Minimal llms.txt generator for Astro | MIT | 18 | 2025-08-25 |
 | [Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker) | Cloudflare Worker that detects and logs AI crawler traffic at the edge | MIT | 1 | 2026-04-01 |
+| [vizibleai/opengeo](https://github.com/vizibleai/opengeo) | Claude Code plugin that audits a brand in AI answers and finds the link (read, found, cited, lifted, recommended) where it drops out; no API keys | MIT | 0 | 2026-12-03 |
 
 There are also several open-source MCP servers that audit AI readiness, llms.txt and per-bot robots.txt rules. Those live in [awesome-seo-mcp](https://github.com/RankSpotAI/awesome-seo-mcp#ai-search-visibility-geo-and-aeo).
 
