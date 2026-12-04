@@ -105,6 +105,7 @@ Before paying anyone, these cost nothing and answer most of the early questions.
 - **Check your server logs** for `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `Bytespider` and `Meta-ExternalAgent`. If none of them appear, no tool will fix that, your content is not being fetched.
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, free if you are already on Cloudflare, shows which AI crawlers hit your site and lets you allow or block them per bot.
 - **Free tiers.** AthenaHQ has a free tier with starting credit, and several tools listed below run free one-off checkers.
+- **[Staila AI Visibility Check](https://staila.app/?utm_source=github-rankspot&utm_medium=github&utm_campaign=staila)**, free, no signup. Asks ChatGPT, Gemini and Claude 15 buyer questions about your category and shows whether your brand is named and who is named instead.
 
 ## AI crawler analytics
 
