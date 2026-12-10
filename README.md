@@ -113,6 +113,7 @@ A different question from visibility: not "does AI mention me" but "does AI even
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, per-bot visibility and control, free on existing plans.
 - **[Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker)**, self-hosted edge worker if you want the raw log.
 - **[Scrunch](https://scrunch.com/)** includes crawler-level analytics alongside its monitoring.
+- **[Sitewalk](https://sitewalkseo.com/)** runs a technical SEO audit inside ChatGPT and checks whether AI bots may read your site and whether your llms.txt exists and is set out correctly.
 - **Your own access logs**, which nobody sells you and which contain the answer.
 
 ## Also in the category
