@@ -87,6 +87,7 @@ Running real visibility tracking means paying for model calls at volume, so even
 | Project | What it does | Licence | Stars | Updated |
 | --- | --- | --- | --- | --- |
 | [elmohq/elmo](https://github.com/elmohq/elmo) | Open-source alternative to Profound and Peec | MIT | 672 | 2026-11-18 |
+| [Canonry/canonry](https://github.com/Canonry/canonry) | Self-hosted tracking for AI mentions and citations, with a CLI and MCP server | MIT | 227 | 2026-12-10 |
 | [alexpospekhov/searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) | Open-source AEO, GEO and SEO stack aimed at AI-native founders | none | 97 | 2026-05-04 |
 | [jdillard/sphinx-llms-txt](https://github.com/jdillard/sphinx-llms-txt) | llms.txt generator for Sphinx documentation | MIT | 33 | 2026-08-03 |
 | [apify/actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) | Crawls a site and builds an llms.txt from its content | Apache-2.0 | 32 | 2026-05-25 |
