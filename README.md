@@ -87,6 +87,7 @@ Running real visibility tracking means paying for model calls at volume, so even
 | Project | What it does | Licence | Stars | Updated |
 | --- | --- | --- | --- | --- |
 | [elmohq/elmo](https://github.com/elmohq/elmo) | Open-source alternative to Profound and Peec | MIT | 672 | 2026-11-18 |
+| [tartini-ai/agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics) | AI agent traffic analysis for websites, with session replays labelled human or AI agent | MIT | 268 | 2026-12-10 |
 | [alexpospekhov/searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) | Open-source AEO, GEO and SEO stack aimed at AI-native founders | none | 97 | 2026-05-04 |
 | [jdillard/sphinx-llms-txt](https://github.com/jdillard/sphinx-llms-txt) | llms.txt generator for Sphinx documentation | MIT | 33 | 2026-08-03 |
 | [apify/actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) | Crawls a site and builds an llms.txt from its content | Apache-2.0 | 32 | 2026-05-25 |
@@ -113,6 +114,7 @@ A different question from visibility: not "does AI mention me" but "does AI even
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, per-bot visibility and control, free on existing plans.
 - **[Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker)**, self-hosted edge worker if you want the raw log.
 - **[Scrunch](https://scrunch.com/)** includes crawler-level analytics alongside its monitoring.
+- **[AgentCake](https://github.com/tartini-ai/agent-traffic-analytics)**, AI agent traffic analysis for websites: self-hosted session replays that label each visit as human or AI agent. It sees browser agents that run the page (Claude in Chrome, ChatGPT agent), not crawlers that only fetch HTML.
 - **Your own access logs**, which nobody sells you and which contain the answer.
 
 ## Also in the category
