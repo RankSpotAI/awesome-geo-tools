@@ -54,6 +54,7 @@ Built for this job and nothing else.
 | [AthenaHQ](https://www.athenahq.ai/) | ChatGPT, Perplexity, AIO, AI Mode, Gemini, Claude, Copilot, Grok, DeepSeek, Meta AI | Continuous | Free tier, then $295 | Paid add-on | No |
 | [RankSpot](https://www.rankspot.ai/) | ChatGPT, Claude, Gemini, AIO | Weekly | $99 | Via MCP | Yes |
 | [Scrunch](https://scrunch.com/) | ChatGPT, Perplexity, Claude, Gemini, Copilot | Not published | Not published | Not published | No |
+| [Wren GEO](https://wrengeo.com/) | ChatGPT only (OpenAI API with web search) | Bi-weekly (Starter) / Weekly (Pro) | $29 | No | No |
 
 A note on reading that table honestly: Rankscale covers by far the most engines for the least money, Otterly has the lowest entry price, and Profound has the deepest enterprise story. RankSpot refreshes weekly where most of this table refreshes daily, which matters if you are in a fast-moving market.
 
@@ -77,6 +78,7 @@ Most of this category reports a number and stops. These go further and change so
 - **[Scrunch](https://scrunch.com/)** delivers AI-optimised content to crawlers through its Agent Experience Platform.
 - **[AthenaHQ](https://www.athenahq.ai/)** includes a content optimisation agent.
 - **[RankSpot](https://www.rankspot.ai/)** generates and publishes articles and produces a weekly prioritised action list.
+- **[Wren GEO](https://wrengeo.com/)** discovers narrow ChatGPT buyer questions you are missing, drafts one ready-to-publish website page after every scheduled check, and offers a 100% human-led 30-page B2B GEO sprint.
 
 Worth deciding early which kind you want, because measurement tools and action tools are priced and evaluated completely differently.
 
