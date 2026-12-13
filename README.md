@@ -114,6 +114,7 @@ A different question from visibility: not "does AI mention me" but "does AI even
 - **[Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker)**, self-hosted edge worker if you want the raw log.
 - **[Scrunch](https://scrunch.com/)** includes crawler-level analytics alongside its monitoring.
 - **Your own access logs**, which nobody sells you and which contain the answer.
+- **[CodeRed Engine](https://hire.codered-engine.workers.dev/)**, a fixed-price outside-in audit of one URL that reports which AI crawlers robots.txt allows, whether llms.txt and llms-full.txt resolve, and whether the page serves Markdown, with the response behind each finding.
 
 ## Also in the category
 
