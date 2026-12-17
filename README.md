@@ -113,6 +113,7 @@ A different question from visibility: not "does AI mention me" but "does AI even
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, per-bot visibility and control, free on existing plans.
 - **[Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker)**, self-hosted edge worker if you want the raw log.
 - **[Scrunch](https://scrunch.com/)** includes crawler-level analytics alongside its monitoring.
+- **[Grizwick AEO Spider](https://gracker.ai/grizwick-aeo-spider)**, desktop crawler that checks which of 16 AI crawlers can reach, read and quote each page, shows the robots.txt line that decided each one, and gives a fix per page. Runs locally on Mac, Windows and Linux, one-time purchase.
 - **Your own access logs**, which nobody sells you and which contain the answer.
 
 ## Also in the category
