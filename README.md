@@ -113,6 +113,7 @@ A different question from visibility: not "does AI mention me" but "does AI even
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, per-bot visibility and control, free on existing plans.
 - **[Cairrot-Inc/cloudflare-ai-crawler-tracker](https://github.com/Cairrot-Inc/cloudflare-ai-crawler-tracker)**, self-hosted edge worker if you want the raw log.
 - **[Scrunch](https://scrunch.com/)** includes crawler-level analytics alongside its monitoring.
+- **[AI LABZ Website Health Report](https://ailabz.ai/website-health-report)**, a per-page report of what robots.txt declares for Googlebot, Bingbot and the ChatGPT, Claude and Perplexity crawlers, plus page-level noindex and metadata checks, each with the rule or tag quoted. $0.50 a page, ordered by email and delivered as HTML and JSON. Reads declared policy only, not crawler traffic.
 - **Your own access logs**, which nobody sells you and which contain the answer.
 
 ## Also in the category
