@@ -102,6 +102,7 @@ There are also several open-source MCP servers that audit AI readiness, llms.txt
 Before paying anyone, these cost nothing and answer most of the early questions.
 
 - **Just ask the models.** Open ChatGPT, Claude, Gemini and Perplexity, ask the ten questions a customer would ask before buying from you, and write down who gets named. This is the whole category in manual form and it is free. Do it before you buy a tool, so you know what the tool should be telling you.
+- **[Anseo llms.txt & AI-Ready Content Generator](https://www.agensi.io/skills/llms-txt-ai-ready-content-generator)**: free agent skill that drafts an llms.txt from a sitemap or URL list and validates an existing file. The [Anseo teardowns](https://anseo.ai/teardowns) publish dated AI-readiness scores for 24 sites.
 - **Check your server logs** for `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `Bytespider` and `Meta-ExternalAgent`. If none of them appear, no tool will fix that, your content is not being fetched.
 - **[Cloudflare AI Crawl Control](https://www.cloudflare.com/)**, free if you are already on Cloudflare, shows which AI crawlers hit your site and lets you allow or block them per bot.
 - **Free tiers.** AthenaHQ has a free tier with starting credit, and several tools listed below run free one-off checkers.
