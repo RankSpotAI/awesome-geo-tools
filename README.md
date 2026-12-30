@@ -90,6 +90,7 @@ Running real visibility tracking means paying for model calls at volume, so even
 | [alexpospekhov/searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) | Open-source AEO, GEO and SEO stack aimed at AI-native founders | none | 97 | 2026-05-04 |
 | [jdillard/sphinx-llms-txt](https://github.com/jdillard/sphinx-llms-txt) | llms.txt generator for Sphinx documentation | MIT | 33 | 2026-08-03 |
 | [apify/actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) | Crawls a site and builds an llms.txt from its content | Apache-2.0 | 32 | 2026-05-25 |
+| [cooleryu/opengeo](https://github.com/cooleryu/opengeo) | Captures live ChatGPT and Google AI Overviews answers in a local browser without paid API keys, compares cited rival pages, drafts page fixes, and ships a free Remote MCP audit server | MIT | 26 | 2026-12-29 |
 | [4hse/astro-llms-txt](https://github.com/4hse/astro-llms-txt) | llms.txt generation for Astro sites | MIT | 22 | 2026-04-21 |
 | [aircodelabs/llms-txt-generator](https://github.com/aircodelabs/llms-txt-generator) | Generates llms.txt and llms-full.txt | MIT | 19 | 2025-06-18 |
 | [nermalcat69/astro-llms-generate](https://github.com/nermalcat69/astro-llms-generate) | Minimal llms.txt generator for Astro | MIT | 18 | 2025-08-25 |
